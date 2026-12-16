@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T04:44:27.158084+00:00",
-  "generated_at_display": "Dec 16, 2026 04:44 UTC",
+  "generated_at": "2026-12-16T19:54:46.366169+00:00",
+  "generated_at_display": "Dec 16, 2026 19:54 UTC",
   "location": "Austin, Texas",
   "window": "NWS forecast periods, approximately 7 days",
   "risks": {
@@ -9,15 +9,15 @@
       "level": "Low"
     },
     "freeze": {
-      "value": "31\u00b0F min",
-      "level": "Elevated"
+      "value": "35\u00b0F min",
+      "level": "Low"
     },
     "rain": {
-      "value": "4% peak",
+      "value": "18% peak",
       "level": "Low"
     },
     "wind": {
-      "value": "15 mph max",
+      "value": "10 mph max",
       "level": "Low"
     }
   },
