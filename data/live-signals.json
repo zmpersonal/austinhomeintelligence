@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T17:40:07.049541+00:00",
-  "generated_at_display": "Dec 30, 2026 17:40 UTC",
+  "generated_at": "2026-12-31T17:53:00.887111+00:00",
+  "generated_at_display": "Dec 31, 2026 17:53 UTC",
   "location": "Austin, Texas",
   "window": "NWS forecast periods, approximately 7 days",
   "risks": {
@@ -13,8 +13,8 @@
       "level": "Low"
     },
     "rain": {
-      "value": "64% peak",
-      "level": "Elevated"
+      "value": "81% peak",
+      "level": "High"
     },
     "wind": {
       "value": "15 mph max",
